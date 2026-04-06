@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-primary: #6100a4;
+  --color-primary-light: #7b2cbf;
+  --color-surface: #fcf9f8;
+  --color-on-surface: #1b1b1c;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface text-on-surface font-sans;
+  }
+}
+
+.kinetic-gradient {
+  background: linear-gradient(135deg, #6100a4 0%, #7B2CBF 100%);
+}
+
+.glass-hud {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.glass-dark {
+  background: rgba(27, 27, 28, 0.05);
+  backdrop-filter: blur(20px);
+}
