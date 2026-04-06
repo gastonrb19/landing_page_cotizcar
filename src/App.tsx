@@ -624,15 +624,13 @@ const Footer = () => {
           <p className="text-slate-400 text-sm">© 2026 Cotizcar</p>
         </div>
         <div className="flex gap-8">
-          {["Instagram", "Facebook"].map((social) => (
-            <a
-              key={social}
-              href="#"
-              className="text-primary font-bold hover:opacity-70 transition-opacity"
-            >
-              {social}
-            </a>
-          ))}
+          <a
+            href="https://instagram.com/cotizcarchile"
+            target="_blank"
+            className="text-primary font-bold hover:opacity-70 transition-opacity"
+          >
+            Instagram
+          </a>
         </div>
       </div>
     </footer>
