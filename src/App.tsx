@@ -99,10 +99,11 @@ const Hero = () => {
               Escribir al Whatsapp
             </a>
             <a
-              href="#como"
+              href="https://instagram.com/cotizcarchile"
+              target="_blank"
               className="bg-white border border-slate-200 text-slate-600 px-8 py-4 rounded-xl font-display tracking-widest text-xs font-bold uppercase hover:bg-slate-50 transition-all"
             >
-              Ver más
+              Nuestro instagram
             </a>
           </div>
         </motion.div>
@@ -614,25 +615,18 @@ const Contact = () => {
 };
 
 const Footer = () => {
+    //Footer displayer
+
   return (
     <footer className="bg-white py-16 border-t border-slate-100">
       <div className="container mx-auto px-6 flex flex-col items-center gap-8">
         <div className="flex flex-col items-center gap-2">
           <span className="font-display font-bold text-2xl text-primary">
-            Cotizcar
+            Cotizcar chile
           </span>
-          <p className="text-slate-400 text-sm">© 2026 Cotizcar</p>
+          <p className="text-slate-400 text-sm">© 2026 todos los derechos reservados</p>
         </div>
-        <div className="flex gap-8">
-          <a
-            href="https://instagram.com/cotizcarchile"
-            target="_blank"
-            className="text-primary font-bold hover:opacity-70 transition-opacity"
-          >
-            Instagram
-          </a>
-        </div>
-      </div>
+       </div>
     </footer>
   );
 };
